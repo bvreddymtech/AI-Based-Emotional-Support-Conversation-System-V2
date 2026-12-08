@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/*.json
+data/processed/
+models/*
+!models/.gitkeep
+results/*
+!results/.gitkeep
+.env
+wandb/
+
+*.zip
+.pytest_cache/
+train_log.txt
